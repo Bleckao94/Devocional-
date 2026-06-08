@@ -1,0 +1,6 @@
+{
+  "name": "Presença",
+  "description": "Devocionais personalizados e crescimento espiritual diário.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
